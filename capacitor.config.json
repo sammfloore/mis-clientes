@@ -1,0 +1,9 @@
+{
+  "appId": "com.misclientes.app",
+  "appName": "Mis Clientes",
+  "webDir": "www",
+  "backgroundColor": "#0c0c0e",
+  "android": {
+    "allowMixedContent": false
+  }
+}
